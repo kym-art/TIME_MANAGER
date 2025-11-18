@@ -1,0 +1,39 @@
+*{
+    align-items: center;
+    margin: 0;
+    padding: 0;
+    background-image: url(../../assets/ACCUEILLANT.png);
+}
+.pt-5{
+    gap:3rem;
+    color: aliceblue;
+    margin-top: 2rem;
+    background-color:  rgb(36, 34, 34);
+    border-color:blue;
+    height:30rem;
+    justify-self: center;
+    justify-content: center;
+    background: transparent;
+    backdrop-filter: blur(10px);
+}
+.btn-primary{
+    color:blue;
+    justify-self: center;
+    margin-top: 3rem;
+}
+.container{
+    width: auto;
+    height: auto;
+    border-color:blue;
+}
+.div1{
+    border-color: blue;
+   
+}
+.pt-4{
+    justify-self: center;
+}
+p{
+    background:transparent;
+    color: none;
+}

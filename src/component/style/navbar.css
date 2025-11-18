@@ -1,0 +1,32 @@
+.nav{
+    display: flex;
+    gap: 5rem;
+    color: blueviolet;
+    margin-left: 4rem;
+    font-size: 1.5rem;
+    font-weight:600;
+    font-style: italic;
+    text-decoration:none;
+    margin-top: .1rem;
+    align-items:end;
+    justify-content: end;
+}
+.nav :last-child {
+    
+    border-color: blue;
+    color: black;
+    background-color: blue;
+    border-radius: 50%;
+    cursor: pointer;
+
+}
+.nav :last-child:hover{
+    color: rgb(149, 149, 204);
+    background-color: rgb(3, 3, 56);
+    justify-self: end;
+}
+h1{
+    color: blue;
+   margin-left: 5rem;
+   justify-self: center;
+}
